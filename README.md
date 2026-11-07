@@ -149,7 +149,7 @@ A job marked **pending/stuck** usually means GitLab cannot assign it to a runner
 4. If the runner requires tags, add the same tag under `default: tags:` in `.gitlab-ci.yml`, or register/enable an untagged runner.
 5. Retry the pipeline after the runner becomes online.
 
-If the page says **no runners available**, the fix is project/group runner registration or enabling the Endava shared runner; changing JavaScript or Maven code will not resolve it. If a job starts and fails, open that job’s log—the remedy will be in the log rather than runner assignment.
+If the page says **no runners available**, the fix is project/group runner registration or enabling the shared runner; changing JavaScript or Maven code will not resolve it. If a job starts and fails, open that job’s log—the remedy will be in the log rather than runner assignment.
 
 ## Repository layout
 
