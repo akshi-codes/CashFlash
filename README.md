@@ -10,6 +10,15 @@
 
 CashFlash is a full-stack digital wallet and payments application. It combines a React 19/Vite web client with Java 21 Spring Boot 4 microservices for wallet operations, payment methods, transactions, KYC, notifications, and PSP-backed card/bank-account verification.
 
+## Demo Accounts
+
+Registered accounts on the live demo instance:
+
+| Name | Email | Password
+| --- | --- | ---
+| Akshay Shet | `ashet895@gmail.com` | Akshay@123
+| Srujal Biradar | `srujal@gmail.com` | Srujal@123
+
 ## Features
 
 - User registration, OTP verification, login, password reset, and PIN flows
