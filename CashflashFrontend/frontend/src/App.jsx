@@ -2,6 +2,7 @@ import LoginPage from "./pages/LoginPage";
 import SignupPage from "./pages/SignupPage";
 import { Routes, Route, Navigate } from "react-router-dom";
 import { ThemeProvider } from "./components/shared/ThemeProvider";
+import { MobileExperienceNotice } from "./components/shared/MobileExperienceNotice";
 import DashboardPage from "./pages/DashboardPage";
 import LandingPage from "./pages/LandingPage";
 import ResetPasswordPage from "./pages/ResetPasswordPage";
@@ -42,6 +43,7 @@ function App() {
         <Route path={appConfig.routes.landing} element={<LandingPage />} />
       </Routes>
 
+      <MobileExperienceNotice />
       <Toaster />
     </ThemeProvider>
   );
